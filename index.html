@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepLearn Interactive - Master Deep Learning Step by Step</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Interactive deep learning education platform with step-by-step visual explanations">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <h1 class="header__title">
+                <svg class="icon__brain" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+                DeepLearn Interactive
+            </h1>
+            <nav class="nav" aria-label="Main navigation">
+                <button class="nav__toggle" aria-label="Toggle navigation menu">
+                    <svg class="icon__menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__container">
+                <h2 id="hero-title" class="hero__title">Master Deep Learning Through Interactive Visualization</h2>
+                <p class="hero__description">Learn complex neural network concepts with animated examples and hands-on simulations designed for all skill levels.</p>
+                <button class="hero__cta" id="startLearning" aria-describedby="hero-description">
+                    <svg class="icon__play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                        <polygon stroke-linecap="round" stroke-linejoin="round" stroke-width="2" points="5,3 19,12 5,21"/>
+                    </svg>
+                    Start Learning Journey
+                </button>
+            </div>
+        </section>
+
+        <section class="progress-section" id="progressSection" aria-labelledby="progress-title">
+            <h3 id="progress-title" class="section__title">Learning Progress</h3>
+            <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar__fill" id="progressFill"></div>
+            </div>
+            <div class="progress-stats">
+                <span class="progress-stats__item">
+                    <svg class="icon__check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                        <polyline stroke-linecap="round" stroke-linejoin="round" stroke-width="2" points="20,6 9,17 4,12"/>
+                    </svg>
+                    <span id="completedTopics">0</span> of <span id="totalTopics">15</span> topics completed
+                </span>
+            </div>
+        </section>
+
+        <section class="topics-grid" id="topicsGrid" aria-labelledby="topics-title">
+            <h3 id="topics-title" class="section__title">Interactive Learning Modules</h3>
+            <div class="grid" id="topicsContainer">
+                <!-- Topics will be dynamically generated -->
+            </div>
+        </section>
+
+        <section class="interactive-demo" id="interactiveDemo" aria-labelledby="demo-title" style="display: none;">
+            <div class="demo__container">
+                <div class="demo__header">
+                    <h3 id="demo-title" class="demo__title">Interactive Neural Network Simulator</h3>
+                    <button class="demo__close" id="closeDemo" aria-label="Close demo">
+                        <svg class="icon__close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <line stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="18" y1="6" x2="6" y2="18"/>
+                            <line stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="6" y1="6" x2="18" y2="18"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="demo__content" id="demoContent">
+                    <!-- Demo content will be dynamically loaded -->
+                </div>
+                <div class="demo__controls">
+                    <button class="demo__control" id="prevDemo" aria-label="Previous demo">
+                        <svg class="icon__prev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline stroke-linecap="round" stroke-linejoin="round" stroke-width="2" points="15,18 9,12 15,6"/>
+                        </svg>
+                        Previous
+                    </button>
+                    <button class="demo__control demo__control--primary" id="nextDemo" aria-label="Next demo">
+                        Next
+                        <svg class="icon__next" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline stroke-linecap="round" stroke-linejoin="round" stroke-width="2" points="9,18 15,12 9,6"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="quiz-section" id="quizSection" style="display: none;" aria-labelledby="quiz-title">
+            <div class="quiz__container">
+                <h3 id="quiz-title" class="quiz__title">Test Your Knowledge</h3>
+                <div class="quiz__content" id="quizContent">
+                    <!-- Quiz content will be loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <p class="footer__text">© 2024 DeepLearn Interactive. Educational content designed for accessibility and engagement.</p>
+        </div>
+    </footer>
+
+    <div class="loading-overlay" id="loadingOverlay" style="display: none;" aria-hidden="true">
+        <div class="spinner" role="status" aria-label="Loading">
+            <svg class="spinner__icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <circle stroke-linecap="round" stroke-linejoin="round" stroke-width="2" cx="12" cy="12" r="10"/>
+            </svg>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
